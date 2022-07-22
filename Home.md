@@ -1,4 +1,4 @@
 ## Welcome to the PixelTech wiki!
 
 ### Blocks
-- [Emitter]()
+- [Emitter](https://github.com/kxu144/PixelTech/wiki/Emitter)
